@@ -10,7 +10,6 @@
     "declarationMap": true,
     "jsx": "react-jsx",
     "jsxImportSource": "preact",
-    "types": ["preact"],
     "strict": true,
     "verbatimModuleSyntax": true,
     "skipLibCheck": true

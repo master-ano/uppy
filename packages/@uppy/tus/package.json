@@ -37,17 +37,14 @@
     "./package.json": "./package.json"
   },
   "dependencies": {
-    "@uppy/companion-client": "workspace:^",
-    "@uppy/utils": "workspace:^",
+    "@uppy/companion-client": "latest",
+    "@uppy/utils": "latest",
     "tus-js-client": "^4.3.1"
   },
   "devDependencies": {
-    "@uppy/core": "workspace:^",
+    "@uppy/core": "latest",
     "jsdom": "^29.1.1",
     "typescript": "^5.8.3",
     "vitest": "^4.1.6"
-  },
-  "peerDependencies": {
-    "@uppy/core": "workspace:^"
   }
 }
